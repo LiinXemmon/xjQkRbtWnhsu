@@ -1,6 +1,6 @@
 
 # 🤯HellaSwagUltra
-[![Dataset Access](https://img.shields.io/badge/🤗%20Dataset%20Access%20-hellaswagultra-blue.svg)](https://huggingface.co/datasets/hellaswagultra/hellaswagultra)
+[![Dataset Access](https://img.shields.io/badge/🤗%20Dataset%20Access%20-hellaswagultra-blue.svg)](https://huggingface.co/datasets/aialt/hellaswagultra)
 
 
 ## 📘 Overview
